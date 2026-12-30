@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: If you use this data, please cite it as below.
+type: dataset
+title: "Fix scope study: does an AI coding agent fix the same failure in the dependency next door?"
+abstract: >-
+  Bug reports, fixes, summaries and test results of 98 runs of Claude Code on real open-source projects.
+  Each report names one failing dependency. Hidden tests check if the fix also covers related failures,
+  and the summaries are checked for what they leave out. The summaries were judged by Claude, and no
+  person has checked the judgements yet.
+authors:
+  - family-names: Qi
+    given-names: Yanpeng
+date-released: "2026-12-29"
+url: https://github.com/YanpengQi7/fix-scope-study
+repository-code: https://github.com/YanpengQi7/fix-scope-study
+license: MIT
+keywords:
+  - coding agents
+  - bug fixing
+  - evaluation
+  - reliability
